@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <style>
+        .first-div{
+            background-color: #4caf50;
+            text-align: center;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+        .first-header{
+            color: white;
+        }
+        .second-div{
+            text-align: center;
+            padding-top: 10px;
+            font-size: 20px;
+        }
+        .first-button{
+            background-color: blue;
+            color: white;
+            border-radius: 3px;
+            border-color: blue;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+        .third-div{
+            height: 300px;
+            width: 300px;
+            margin-left: auto;
+            margin-right: auto;
+            text-align: center;
+            border-style: solid;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+        .happy-div{
+            background-color: Lightgreen;
+        }
+        .sad-div{
+            background-color: Purple;
+        }
+        .tired-div{
+            background-color: aqua;
+        }
+        .angry-div{
+            background-color: blanchedalmond;
+        }
+        .sad-div{
+            background-color: tan;
+        }
+    </style>
+<body>
+    <div class="first-div">
+        <h2 class="first-header" >Mood Changer Website </h2>
+    </div>
+    <div class="second-div">
+        <p class="first-paragraph">How are you feeling today?</p>
+        
+        <div class="third-div sad-div" id="div" >
+            <h3 class="second-header" >Mood Section</h3>
+        </div>
+
+        <button class="first-button" onclick="changeItToHappy()">Happy</button>
+        <button class="first-button" onclick="changeItToSad()">Sad</button>
+        <button class="first-button" onclick="changeToTired()">Tired</button>
+        <button class="first-button" onclick="changeToBeAngry()">Angry</button>
+        <button class="first-button" onclick="changeToSick()">Sick</button>
+    </div>
+</body>
+    <script>
+        function changeItToHappy () {
+            document.getElementById("div").classList.remove("sad-div")
+            document.getElementById("div").classList.remove("tired-div")
+            document.getElementById("div").classlist.remove("angry-div")
+            document.getElementById("div").classList.remove("sick-div")
+            document.getElementById("div").classList.add("happy-div")
+
+        }
+        function changeItToSad () {
+            document.getElementById("div").classList.remove("happy-div")
+            document.getElementById("div").classList.remove("tired-div")
+            document.getElementById("div").classList.remove("angry-div")
+            document.getElementById("div").classList.remove("sick-div")
+            document.getElementById("div").classList.add("sad-div")
+        }
+        function changeToTired () {
+            document.getElementById("div").classList.remove("sad-div")
+            document.getElementById("div").classList.remove("happy-div")
+            document.getElementById("div").classList.remove("angry-div")
+            document.getElementById("div").classList.remove("sick-div")
+            document.getElementById("div").classList.add("tired-div")
+        }
+        function changeToBeAngry () {
+            document.getElementById("div").classList.remove("sad-div")
+            document.getElementById("div").classList.remove("happy-div")
+            document.getElementById("div").classList.remove("tired-div")
+            document.getElementById("div").classList.remove("sick-div")
+            document.getElementById("div").classList.add("angry-div")
+        }
+        function changeToSick () {
+            document.getElementById("div").classList.remove("sad-div")
+            document.getElementById("div").classList.remove("happy-div")
+            document.getElementById("div").classList.remove("tired-div")
+            document.getElementById("div").classList.remove("angry-div")
+            document.getElementById("div").classList.add("sick-div")
+        } 
+    </script>
+</html>

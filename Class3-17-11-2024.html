@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <style>
+        body{
+            background-color: #f9f9f9;
+        }
+        .first-div{
+            background-color: white;
+            text-align: center;
+            border-style: solid;
+            border-color: white;
+            margin-right: 250px;
+            margin-left: 250px;
+            margin-top: 20px;
+        }
+        .first-header{
+            color: blue;
+        }
+        .first-paragraph{
+            text-align: center;
+        }
+        .first-button{
+            border-radius: 5px;
+            background-color: blue;
+            color: white;
+            border: none;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+    </style>
+<body>
+    <div class="first-div">
+        <h1 class="first-header" id="header">The Importance of Exercise</h1>
+        <p class="first-paragraph" id="life">Regular physical activity is essential for maintaining a healthy
+body and mind. Exercise helps improve cardiovascular health, build strength, reduce stress, and boost
+overall well-being. Even a short daily workout can make a big difference in your life.</p>
+        <button class="first-button" onclick="changeMyHeaderName()">Learn More</button>
+        <button class="first-button" onclick="changeMyToGetStarted()">Get Started</button>
+        <button class="first-button" onclick="changeToBoostMe()">Energetic</button>
+        <button class="first-button" onclick="changeMyParaName()">Info</button>
+    </div>
+</body>
+<script>
+    
+    function changeMyHeaderName () {
+        document.getElementById("header").innerHTML = "Marvin is the most serious student on earth"    
+    }
+
+    function changeMyToGetStarted () {
+        document.getElementById("header").innerHTML = "Get started"
+    }
+
+    function changeToBoostMe () {
+        document.getElementById("header").innerHTML = "Energetic"
+    }
+    function changeMyParaName () {
+        document.getElementById("life").innerHTML = "Stay healthy,stay strong, exercise today!"
+    }
+</script>
+</html
